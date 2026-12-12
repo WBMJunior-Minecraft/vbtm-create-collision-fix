@@ -6,7 +6,11 @@ NeoForge 1.21.1, Create 6.0.10 only. One mixin that stops the server crash
 initialises them; 6.0.9 used `Vec3.ZERO`. The mixin restores `Vec3.ZERO` after construction and after each `reset()`,
 which is exactly the 6.0.9 behaviour. Upstream: Creators-of-Create/Create #10218, #10278.
 
-Pinned to Create `[6.0.10,6.0.11)`: remove this jar when Create ships the fix. Both sides. MIT.
+Pinned to Create `[6.0.10,6.0.11)`: remove this jar when Create ships the fix. Both sides.
 
 Build: `gradle build` (ModDevGradle 2.0, Java 21) with Create 6.0.10 and its bundled Flywheel/Ponder/Registrate in
 `libs/` (git-ignored).
+
+## License
+
+LGPL-3.0-only. See [LICENSE.md](LICENSE.md) and [COPYING](COPYING). By Wesley and Claude.
